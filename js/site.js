@@ -11,11 +11,9 @@ const MENU = [
       // { label: "A dog lover", href: "dogs.html", note: "Marie, and the dogs I helped in Taiwan" },
       // { label: "My hobbies", href: "hobbies.html", note: "Stand-up comedy, cooking, hiking" },
     ] },
-  { label: "Research", href: "research.html" },
-  // collaborators page hidden for now; to bring the drop-down back, use these 3 lines instead of the one above:
-  // { label: "Research", children: [
-  //     { label: "Research", href: "research.html", note: "What I work on, and selected papers" },
-  //     { label: "My Mentors/Collaborators", href: "collaborators.html", note: "The people I learn from and work with" } ] },
+  { label: "Research", children: [
+      { label: "Research", href: "research.html", note: "What I work on, and selected papers" },
+      { label: "My Mentors/Collaborators", href: "collaborators.html", note: "The people I learn from and work with" } ] },
   { label: "Publications", href: "publications.html" },
   { label: "Talks", href: "talks.html" },
   { label: "Mentoring", href: "mentoring.html" },
