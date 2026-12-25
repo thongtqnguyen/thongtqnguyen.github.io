@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- list of public pages for Google; add a line when a new page goes live -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://thongtqnguyen.github.io/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/cv.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/journey.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/research.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/publications.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/talks.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/mentoring.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/outreach.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/blog.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://thongtqnguyen.github.io/contact.html</loc><lastmod>2026-12-26</lastmod></url>
+</urlset>
