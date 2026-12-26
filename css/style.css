@@ -94,6 +94,7 @@ main { padding-bottom: 4rem; }
 /* title size follows the column width so it stays on one line (12cqi fits ~20 letters; longer title = smaller number) */
 .hello h1 { font-family: var(--serif); font-weight: 600; color: var(--ink); font-size: clamp(2.4rem, 5vw, 4.4rem); font-size: clamp(1.6rem, 12cqi, 4.4rem); letter-spacing: -0.02em; margin: 0 0 1rem; line-height: 1.02; }
 .lead { font-size: 1.3rem; line-height: 1.5; }
+.contact-intro { margin: 2.2rem 0 0.4rem; }
 .hello-photo img { border-radius: 6px; }
 .hello-photo figcaption { text-wrap: balance; font-style: italic; font-size: 0.95rem; line-height: 1.45; color: var(--muted); text-align: center; margin-top: 0.6rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1.6rem 0 1.2rem; }
