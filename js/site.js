@@ -32,7 +32,8 @@ const FOOTER = `
       <a href="https://scholar.google.com/citations?user=ibOam0UAAAAJ">Google Scholar</a>
       <a href="https://orcid.org/0000-0002-8460-0219">ORCID</a>
       <a href="https://github.com/thongtqnguyen">GitHub</a>
-      <a href="https://www.linkedin.com/in/thong-t-q-nguyen-bb83521b8/">LinkedIn</a><br>
+      <a href="https://www.linkedin.com/in/thong-t-q-nguyen-bb83521b8/">LinkedIn</a>
+      <a href="https://bsky.app/profile/thongtqnguyen.bsky.social">Bluesky</a><br>
       <span>Updated December 2026</span></p>
   </div>`;
 
